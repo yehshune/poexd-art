@@ -3397,5 +3397,8 @@
   "Weapons/TwoHandWeapons/WarStaves/Warstaff11": "298fcbfd2905a62bde91c26605eedc8a132b7ed482be2f8110146b1013d8d767",
   "Weapons/TwoHandWeapons/WarStaves/Warstaff12": "b4778597aa0387fd1358cedfd21fa7e2c5b94a725aac340a089a0c45579dd74f",
   "Weapons/TwoHandWeapons/WarStaves/Warstaff13": "213c9702a19f2bd24212716078bc1248dea43b232567595a5b6543c085880bca"
- }
+ },
+ "missing": [
+  "Weapons/OneHandWeapons/OneHandSwords/Uniques/DomhansDespair"
+ ]
 }
