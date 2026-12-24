@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "patch": "1.0.1.1.2",
+ "patch": "1.0.1.2.2",
  "images": {
   "Amulets/Basetypes/AbsentAmulet": "1ab6b3497321f284d321a898ce8fc039031abb0832ea4caed9f26e04b3ea4b12",
   "Amulets/Basetypes/AmberAmulet": "912503a419386ab067ec38049ed296238687c5b8195ff6ddf4c82fca91c2537c",
